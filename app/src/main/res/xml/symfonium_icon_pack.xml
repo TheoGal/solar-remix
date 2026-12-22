@@ -258,7 +258,7 @@
         <icon key="playback.chapter.previous" drawable="@drawable/ic_double_alt_arrow_left_linear" />
         <icon key="playback.queue" drawable="@drawable/ic_playlist_linear" />
         <icon key="playback.queue.active" drawable="@drawable/ic_playlist_bold" />
-        <icon key="playback.queue.chevron" drawable="@drawable/ic_alt_arrow_up_linear" />
+        <icon key="playback.queue.chevron" drawable="@drawable/ic_double_alt_arrow_up_linear" />
         <icon key="playback.queue.next" drawable="@drawable/ic_own_next" />
         <icon key="playback.radio.mix" drawable="@drawable/ic_station_linear" />
         <icon key="playback.radio.mix.button" drawable="@drawable/ic_station_linear" />
