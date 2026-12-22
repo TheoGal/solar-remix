@@ -330,8 +330,8 @@
         <icon key="settings.now.playing" drawable="@drawable/ic_play_circle_linear" />
         <icon key="settings.output.device" drawable="@drawable/ic_speaker_linear" />
         <icon key="settings.playback" drawable="@drawable/ic_play_circle_linear" />
-        <icon key="settings.playback.advanced" drawable="@drawable/ic_tuning_4_linear" />
-        <icon key="settings.playback.automatic" drawable="@drawable/ic_magic_stick_2_linear" />
+        <icon key="settings.playback.advanced" drawable="@drawable/ic_settings_minimalistic_linear" />
+        <icon key="settings.playback.automatic" drawable="@drawable/ic_own_autobadge" />
         <icon key="settings.playback.buttons" drawable="@drawable/ic_own_remote" />
         <icon key="settings.playback.buttons.click.one" drawable="@drawable/ic_own_num1" />
         <icon key="settings.playback.buttons.click.three" drawable="@drawable/ic_own_num3" />
@@ -339,7 +339,7 @@
         <icon key="settings.playback.buttons.slow" drawable="@drawable/ic_stopwatch_linear" />
         <icon key="settings.playback.decoding" drawable="@drawable/ic_cpu_linear" />
         <icon key="settings.playback.focus" drawable="@drawable/ic_pause_circle_linear" />
-        <icon key="settings.playback.general" drawable="@drawable/ic_settings_minimalistic_linear" />
+        <icon key="settings.playback.general" drawable="@drawable/ic_tuning_4_linear" />
         <icon key="settings.playback.history" drawable="@drawable/ic_history_linear" />
         <icon key="settings.playback.last.played" drawable="@drawable/ic_history_2_linear" />
         <icon key="settings.playback.progress" drawable="@drawable/ic_own_plusone" />
